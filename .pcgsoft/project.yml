@@ -1,0 +1,36 @@
+# PCGsoft portfolio manifest — proposal data only.
+#
+# This file proposes project-owned metadata for the PCGsoft portfolio. It grants
+# nothing and publishes nothing: the canonical, human-approved record for this
+# project lives in PCGsoft's own site repository, and no field here overrides
+# it. Review it at milestones, releases and material capability or status
+# changes, never for routine commits.
+#
+# Safe YAML subset only (the site's parser rejects anchors, tags, aliases and
+# multi-line values), schema version 2, at most 24 KB, and never a hostname, IP
+# address, path, username, credential, private repository detail, task content,
+# log or dashboard URL. Drafted 2026-11-28 from this repository's design
+# documents and the canonical record; nothing here has been applied to that
+# record.
+schemaVersion: 2
+project:
+  slug: riff-wilde
+  name: Riff Wilde and the Sold Out Saga
+  category: creative
+  status: prototype
+  statusLabel: Prototype
+  summary: "A comic narrative game that follows Riff Wilde through a humorous music-industry adventure, for players who enjoy story-led comedy. It is a prototype: the repository holds the game project and its design notes rather than a finished release."
+  parentProject: null
+  relatedProjects:
+    - read-me-a-story
+  lastReviewed: 2026-11-28
+repository:
+  role: primary
+web:
+  state: none
+  urls: []
+publication:
+  eligible: false
+  notes: Requires explicit PCGsoft review.
+activity:
+  enabled: false
